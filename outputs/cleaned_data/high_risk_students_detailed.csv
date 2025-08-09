@@ -1,0 +1,4 @@
+ID,Age,Gender,Socioeconomic Status,Education Level,Attendance %,Overall_Performance,Course Completion,Risk_Score
+S003,20,Female,Low,Undergraduate,72,83.0,Incomplete,60
+S010,24,Female,Low,Undergraduate,70,81.0,Incomplete,60
+S006,19,Female,Low,High School,75,79.0,Incomplete,55
